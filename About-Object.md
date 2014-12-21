@@ -27,11 +27,10 @@ d.roam();
 if (o instanceof Dog) {
     Dog d = (Dog) o;
 }
-课后练习
 
-​声明一个Object对象，然后强制转换成Dog类型并判断是否转换成功。
+`原因解答：Object o = myArrayList.get(0)作用是取出myArrayList数组里面的0号元素也就是第一个对象,并且将它起名为o，此时o的类是Object（或者说虚拟机默认他是Object），但是实际上他是Dog。为了能使用它需要把类转换回来。`
 
-Dog.java
+课后练习： ​声明一个Object对象，然后强制转换成Dog类型并判断是否转换成功。Dog.java
 <pre><code>
 import java.util.*;
 
@@ -99,7 +98,7 @@ public class Dog {
     }
 }
 </code></pre>
-###instanceof
+###Instanceof
 '对象 instanceof 对象' 返回一个boolean值，但以为对象名称与intanceof空格相连，若与字符串一起输出，编译器不认得，因此要加括号
 
 `System.out.println("o是否是Dog类 " + (o instanceof Dog));`
