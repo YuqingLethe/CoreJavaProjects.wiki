@@ -28,9 +28,9 @@ if (o instanceof Dog) {
     Dog d = (Dog) o;
 }
 
-`原因解答：Object o = myArrayList.get(0)作用是取出myArrayList数组里面的0号元素也就是第一个对象,并且将它起名为o，此时o的类是Object（或者说虚拟机默认他是Object），但是实际上他是Dog。为了能使用它需要把类转换回来。`
+>原因解答：Object o = myArrayList.get(0)作用是取出myArrayList数组里面的0号元素也就是第一个对象,并且将它起名为o，此时o的类是Object（或者说虚拟机默认他是Object），但是实际上他是Dog。为了能使用它需要把类转换回来。
 
-课后练习： ​声明一个Object对象，然后强制转换成Dog类型并判断是否转换成功。Dog.java
+课后练习： ​> 声明一个Object对象，然后强制转换成Dog类型并判断是否转换成功。Dog.java
 <pre><code>
 import java.util.*;
 
