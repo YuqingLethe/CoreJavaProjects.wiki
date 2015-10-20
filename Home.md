@@ -1,5 +1,5 @@
 Welcome to the SilverJavaNote wiki
 
-I will write down my Java note here. I am a beginner of Java. 
-
-这里还要写点什么好呢？不写了 看做的。
+Some Tips when programming in Java:
+1. 选中你要加注释的区域，用ctrl+shift+C 或者ctrl+/ 会加上//注释
+2. 先把你要注释的东西选中，用shit+ctrl+/ 会加上/*    */注释
