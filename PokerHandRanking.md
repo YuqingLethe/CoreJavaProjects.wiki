@@ -15,4 +15,4 @@
 
 ## Unsolved Questions:
 
-1. To build JSONArray, no way to assign several values together?
+1. To build JSONArray, any way to assign several values in one time?
